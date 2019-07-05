@@ -1,0 +1,1 @@
+Copyright &copy; 2019 by Pittsburgh District Church of the Nazarene
