@@ -155,7 +155,7 @@ You can generate these coordinates from the address by using http://geojson.io/.
 			"zip": "1####"
                 },
 		"phone": "(###) ###-####",
-		"website": "https://pghaz.org/",
+		"website": "https://pghnaz.org/",
 		"social": {
 			"facebook": "https://www.facebook.com/FACEBOOK_ID/",
                         "instagram": "https://instagram.com/INSTAGRAM_ID/",
